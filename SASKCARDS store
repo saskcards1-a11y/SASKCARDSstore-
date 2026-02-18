@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SASKCARDS | Local Card Collectibles</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; color: #333; }
+        header { background: #1a4a2e; color: white; padding: 1rem; text-align: center; }
+        nav { background: #f4f4f4; padding: 10px; text-align: center; border-bottom: 2px solid #ddd; }
+        nav a { margin: 0 15px; text-decoration: none; color: #1a4a2e; font-weight: bold; }
+        .hero { background: #e8f5e9; padding: 60px 20px; text-align: center; }
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; color: #1a4a2e; }
+        .container { padding: 40px; max-width: 1000px; margin: auto; }
+        .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .card-item { border: 1px solid #ddd; padding: 20px; border-radius: 8px; text-align: center; transition: 0.3s; }
+        .card-item:hover { box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .btn { background: #c5a059; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; display: inline-block; margin-top: 10px; }
+        footer { background: #333; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SASKCARDS</h1>
+    <p>From the Prairies to your Collection</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Shop All</a>
+    <a href="#">New Arrivals</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Your Trusted Source for Cards in Saskatchewan</h1>
+    <p>Buying, selling, and trading the best in sports and TCG.</p>
+    <a href="#shop" class="btn">Browse Collection</a>
+</section>
+
+<div class="container" id="shop">
+    <h2 style="text-align: center;">Featured Collections</h2>
+    <div class="card-grid">
+        <div class="card-item">
+            <h3>Sports Cards</h3>
+            <p>NHL, MLB, and NFL hobby boxes and singles.</p>
+            <a href="#" class="btn">Shop Sports</a>
+        </div>
+        <div class="card-item">
+            <h3>TCG & Gaming</h3>
+            <p>Pokémon, Magic: The Gathering, and more.</p>
+            <a href="#" class="btn">Shop TCG</a>
+        </div>
+        <div class="card-item">
+            <h3>Local Legends</h3>
+            <p>Limited edition Saskatchewan-themed cards.</p>
+            <a href="#" class="btn">View More</a>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 SASKCARDS | Proudly based in Saskatchewan</p>
+</footer>
+
+</body>
+</html>
